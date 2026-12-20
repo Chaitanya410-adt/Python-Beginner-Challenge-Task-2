@@ -64,6 +64,5 @@ README.md – Project documentation.
 
 ## Author
 
-Anish Manna
-B.Tech in AI-DS (First Year)
-Beginner level Python mini project.
+Chaitanya
+B.Tech in CCE (First Year)
